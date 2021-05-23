@@ -7,10 +7,10 @@ Rope walking bot: most of the subjects are based on wheeled mobile robots and ar
 |2) should machine be the user friendly?|yes, it should user friendly|objective|
 |3) how much does the machine cost?|it should not exceed 5-6 thousand|constraint|
 |4)what is the main function of the bot?|can move across the space through the rope |function|
-|5)Estimated durability of the bot?|Minimum 2 years|constraints|
+|5)Estimated durability of the bot?|Minimum 5 years|constraints|
 |6)What should be the weight of the bot?|Less than 5 kg|Constraints|
 |7)Whether it should be locomotive or stationary?|It should be locomotive.|Objective|
-|8) how many hours should it work?|Minimum of 4-5 hours.|Constraint|
+|8) how many hours should it work?|Minimum of 8 hours.|Constraint|
 |9)Machine should be portable or fixed in specific industry?|Should be Portable.|Objective|
 |10)What is the minimum weight of the load?|2kg.|Constraint|
 |11)The minimum distance it should travel?|It should travel at least 20m.|Constraint|
@@ -33,22 +33,27 @@ Design a semi-automatic rope walking bot, which should be locomotive, work as us
 |S.NO|Constraints|
 |----|-----------|
 |01|It should not exceed the cost of 5-6 thousand|
-|02|The durability of the bot should be a minimum of 2 years|
+|02|The durability of the bot should be a minimum of 5 years|
 |03|The weight of the bot should be a maximum of 5KG|
-|04|Bot should work a minimum of 4-5 hours|
+|04|Bot should work a minimum of 8 hours|
 |05|The minimum weight of the load should be 2KG|
 |06|It should travel at least 20m|
 |07|The Bot should be four-legged|
 |08|The volume of the bot should 2*2*3 feet|
 
 **Problem Definition 1.3**
-Design a semi-automatic bot of the volume 2*2*3 feet, which can carry a minimum load of 2KG. The Bot should be four-legged with a maximum weight of 5KG. The Bot should work minimum for 4-5 hours and It should travel at least of distance 20m. Bot should not exceed 5-6 thousand of cost and durability should be a minimum of 2 years at least.
+Design a semi-automatic bot of the volume 2*2*3 feet, which can carry a minimum load of 2KG. The Bot should be four-legged with a maximum weight of 5KG. The Bot should work minimum for 8 hours and It should travel at least of distance 20m. Bot should not exceed 5-6 thousand of cost and durability should be a minimum of 5 years at least.
 **1.4  Identification of functions:**
 |S.NO| Functions|
 |----|----------|
 |01| It can move across space through the rope with some weight.|
 |02|We can use it in daily life|
 |03|Controllable moving of the bot if possible.|
+
+**Problem definition 1.4**
+Design a semi-automatic bot of volume 2*2*3 feet, which can move in space through rope carrying a minimum load of 2KG. The Bot should be four-legged with a maximum weight of 5KG. The Bot should work minimum for 8 hours and It should travel at least of distance of 20m. Bot should not exceed cost of 5-6 thousand, durability should be a minimum of 5 years at least and control over moving of the bot is optional.
+
+
 
 
 
