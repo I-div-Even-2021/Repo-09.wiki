@@ -16,7 +16,7 @@ Rope walking bot: most of the subjects are based on wheeled mobile robots and ar
 |11)The minimum distance it should travel?|It should travel at least 20m.|Constraint|
 |12)Bot should be four-legged or two-legged?|Four-legged.|Constraint|
 |13)In what time you want bot to be manufactured?|On or after 15 weeks.|Constraint|
-|14)What should be the volume of the bot?|2x2x3 feet|Constraint|
+|14)What should be the volume of the bot?|1.5x1.5x1.5 feet|Constraint|
 |15)What are the other features you expecting?|Controllable moving of the bot if possible.|Function|
 
 **1.2 Identification of client’s objectives**
@@ -39,10 +39,10 @@ Design a semi-automatic rope walking bot, which should be locomotive, work as us
 |05|The minimum weight of the load should be 2KG|
 |06|It should travel at least 20m|
 |07|The Bot should be four-legged|
-|08|The volume of the bot should 2x2x3 feet|
+|08|The volume of the bot should 1.5x1.5x1.5 feet|
 
 **Problem Definition 1.3**
-Design a semi-automatic bot of the volume 2x2x3 feet, which can carry a minimum load of 2KG. The Bot should be four-legged with a maximum weight of 5KG. The Bot should work minimum for 8 hours and It should travel at least of distance 20m. Bot should not exceed 5-6 thousand of cost and durability should be a minimum of 5 years at least.
+Design a semi-automatic bot of the volume 1.5x1.5x1.5 feet, which can carry a minimum load of 2KG. The Bot should be four-legged with a maximum weight of 5KG. The Bot should work minimum for 8 hours and It should travel at least of distance 20m. Bot should not exceed 5-6 thousand of cost and durability should be a minimum of 5 years at least.
 **1.4  Identification of functions:**
 |S.NO| Functions|
 |----|----------|
@@ -54,7 +54,7 @@ Design a semi-automatic bot of the volume 2x2x3 feet, which can carry a minimum 
 Design a robot to transfer the low weight things across the space through the rope,we can expect many futures from it like transportation,information and communication. We can use it in daily life.
 
 **Problem definition 1.5**
-Design a semi-automatic bot of volume 2x2x3 feet, which can move in space through rope carrying a minimum load of 2KG. The Bot should be four-legged with a maximum weight of 5KG. The Bot should work minimum for 4-5 hours and It should travel at least of distance of 20m. Bot should not exceed cost of 5-6 thousand, durability should be a minimum of 2 years at least and control over moving of the bot is optional.
+Design a semi-automatic bot of volume 1.5x1.5x1.5 feet, which can move in space through rope carrying a minimum load of 2KG. The Bot should be four-legged with a maximum weight of 5KG. The Bot should work minimum for 4-5 hours and It should travel at least of distance of 20m. Bot should not exceed cost of 5-6 thousand, durability should be a minimum of 2 years at least and control over moving of the bot is optional.
 
 
 
