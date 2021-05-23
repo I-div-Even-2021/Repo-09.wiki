@@ -1,6 +1,7 @@
 ** Need Statement**
 
-Rope walking bot: most of the subjects are based on wheeled mobile robots and are moving on the floor but we need rope walking bot can be applied to transport goods in a factory or transport casualty in rescue operation.
+**Rope walking bot**:
+ Most of the subjects are based on wheeled mobile robots and are moving on the floor but we need rope walking bot can be applied to transport goods in a factory or transport casualty in rescue operation.
 |Questions|answers|objective/constraints/functions|
 |----------|--------------|-----------------------|
 |1) should the machine be automatic or manual?|the machine should be semiautomatic|objective|
