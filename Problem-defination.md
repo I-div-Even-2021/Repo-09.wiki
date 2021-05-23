@@ -7,3 +7,22 @@ Rope walking bot: most of the subjects are based on wheeled mobile robots and ar
 |2) should machine be the user friendly?|yes, it should user friendly|objective|
 |3) how much does the machine cost?|it should not exceed 5-6 thousand|constraint|
 |4)what is the main function of the bot?|can move across the space through the rope |function|
+|5)Estimated durability of the bot?|Minimum 2 years|constraints|
+|6)What should be the weight of the bot?|Less than 5 kg|Constraints|
+|7)Whether it should be locomotive or stationary?|It should be locomotive.|Objective|
+|8) how many hours should it work?|Minimum of 4-5 hours.|Constraint|
+|9)Machine should be portable or fixed in specific industry?|Should be Portable.|Objective|
+|10)What is the minimum weight of the load?|2kg.|Constraint|
+|11)The minimum distance it should travel?|It should travel at least 20m.|Constraint|
+|12)Bot should be four-legged or two-legged?|Four-legged.|Constraint|
+|13)In what time you want bot to be manufactured?|On or after 15 weeks.|Constraint|
+|14)What should be the volume of the bot?|2x2x3 feet|Constraint|
+|15)What are the other features you expecting?|Controllable moving of the bot if possible.|Function|
+
+
+
+
+
+
+
+
