@@ -27,9 +27,9 @@ Rope walking bot: most of the subjects are based on wheeled mobile robots and ar
 |03|The bot should be portable.|
 |04|The bot should be Semi-automatic.|
 
-**Problem Definition 1.1**
+**Problem Definition 1.2**
 Design a semi-automatic rope walking bot, which should be locomotive, work as user-friendly and Make sure It should be portable.   
-**1.4 Identification of Constraints**
+**1.3 Identification of Constraints**
 |S.NO|Constraints|
 |----|-----------|
 |01|It should not exceed the cost of 5-6 thousand|
@@ -40,6 +40,16 @@ Design a semi-automatic rope walking bot, which should be locomotive, work as us
 |06|It should travel at least 20m|
 |07|The Bot should be four-legged|
 |08|The volume of the bot should 2*2*3 feet|
+
+**Problem Definition 1.3**
+Design a semi-automatic bot of the volume 2*2*3 feet, which can carry a minimum load of 2KG. The Bot should be four-legged with a maximum weight of 5KG. The Bot should work minimum for 4-5 hours and It should travel at least of distance 20m. Bot should not exceed 5-6 thousand of cost and durability should be a minimum of 2 years at least.
+**1.4  Identification of functions:**
+|S.NO| Functions|
+|----|----------|
+|01| It can move across space through the rope with some weight.|
+|02|We can use it in daily life|
+|03|Controllable moving of the bot if possible.|
+
 
 
 
