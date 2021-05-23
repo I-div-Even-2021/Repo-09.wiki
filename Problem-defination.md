@@ -43,6 +43,7 @@ Design a semi-automatic rope walking bot, which should be locomotive, work as us
 
 **Problem Definition 1.3**
 Design a semi-automatic bot of the volume 1.5x1.5x1.5 feet, which can carry a minimum load of 2KG. The Bot should be four-legged with a maximum weight of 5KG. The Bot should work minimum for 8 hours and It should travel at least of distance 20m. Bot should not exceed 5-6 thousand of cost and durability should be a minimum of 5 years at least.
+
 **1.4  Identification of functions:**
 |S.NO| Functions|
 |----|----------|
