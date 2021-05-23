@@ -1,6 +1,7 @@
-Need statement ;Ropewalking bot 
+# You are here, The Repo-9 Wiki!!
+##  Need statement: Rope walking bot 
 
-Members
+###  Members
 |Sl.no | Student name |	Roll number | USN |
 |------|--------------|-------------|-----|
 |01| Sandeep Halkatti |930|01fe20bcs014|
