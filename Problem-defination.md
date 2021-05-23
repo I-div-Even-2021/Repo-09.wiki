@@ -1,5 +1,4 @@
-**1.	Problem definition:**
-1.1 Need Statement:
+** Need Statement:**
 Rope walking bot: most of the subjects are based on wheeled mobile robots and are moving on the floor but we need rope walking bot can be applied to transport goods in a factory or transport casualty in rescue operation.
 |Questions|answers|objective/constraints/functions|
 |----------|--------------|-----------------------|
