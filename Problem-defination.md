@@ -38,6 +38,9 @@ Design a semi-automatic rope walking bot, which should be locomotive, work as us
 |04|Bot should work a minimum of 4-5 hours|
 |05|The minimum weight of the load should be 2KG|
 |06|It should travel at least 20m|
+|07|The Bot should be four-legged|
+|08|The volume of the bot should 2*2*3 feet|
+
 
 
 
