@@ -54,8 +54,7 @@ Design a semi-automatic bot of the volume 1.5x1.5x1.5 feet, which can carry a mi
 **Problem definition 1.4**
 Design a robot to transfer the low weight things across the space through the rope,we can expect many futures from it like transportation,information and communication. We can use it in daily life.
 
-**Problem definition 1.5**
-Design a semi-automatic bot of volume 1.5x1.5x1.5 feet, which can move in space through rope carrying a minimum load of 2KG. The Bot should be four-legged with a maximum weight of 5KG. The Bot should work minimum for 8 hours and It should travel at least of distance of 20m. Bot should not exceed cost of 5-6 thousand, durability should be a minimum of 5 years at least and control over moving of the bot is optional.
+
 
 
 
