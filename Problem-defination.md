@@ -19,7 +19,13 @@ Rope walking bot: most of the subjects are based on wheeled mobile robots and ar
 |14)What should be the volume of the bot?|2x2x3 feet|Constraint|
 |15)What are the other features you expecting?|Controllable moving of the bot if possible.|Function|
 
-1.2 Identification of client’s objectives
+**1.2 Identification of client’s objectives**
+|S.NO|Client’s objectives|
+|----|-------------------|
+|01|The bot should be locomotive.|
+|02|The bot should be User-friendly.|
+|03|The bot should be portable.|
+|04|The bot should be Semi-automatic.|
 
 
 
