@@ -1,6 +1,6 @@
 ##Establishing functions
 |SI no|Fuctions|
-|.....|........|
+|-----|--------|
 |1|Move through the rope|
 |2|Carry some  load|
 |3|Move with variable speed|
